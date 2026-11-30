@@ -1,9 +1,9 @@
 cask "solferry" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.0.5"
-  sha256 arm:   "60e203ac375efcb6663dbb89bc9f1aa740c76cf5bd96e39bdf0b9d57a690b597",
-         intel: "0a317c613c7add75bd21291ccddce55d2453b246aca7e73c9341d127ef3a84cd"
+  version "0.0.6"
+  sha256 arm:   "faffe1f24e6d360ecb279f01cc3fb51cbfe33e870f5e2bebbe73377b4a78dd80",
+         intel: "c1ab02cb3c94a8bf5f295a4fdaf83f97656bd8719d93850e948f673cf9a51d19"
 
   url "https://github.com/berkinory/solferry/releases/download/v#{version}/Solferry-macos-#{arch}.dmg"
   name "Solferry"

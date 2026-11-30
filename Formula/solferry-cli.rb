@@ -7,12 +7,12 @@ class SolferryCli < Formula
   depends_on :linux
 
   on_arm do
-    url "https://github.com/berkinory/solferry/releases/download/v0.0.5/solferry-cli-linux-aarch64.tar.xz"
-    sha256 "84227aeb383f2a2312c58aa3ebd1668545ab404afcc22a75bc74a70076493655"
+    url "https://github.com/berkinory/solferry/releases/download/v0.0.6/solferry-cli-linux-aarch64.tar.xz"
+    sha256 "e212384aac4215337b55c9aae4fb39c9aa55222ef24b2a827b09ed5d5feafe53"
   end
   on_intel do
-    url "https://github.com/berkinory/solferry/releases/download/v0.0.5/solferry-cli-linux-x86_64.tar.xz"
-    sha256 "a55531aec9990b9b324f1aa4df25a91723b591defb128ee57facbb9f9c08e246"
+    url "https://github.com/berkinory/solferry/releases/download/v0.0.6/solferry-cli-linux-x86_64.tar.xz"
+    sha256 "25d571543e2146683ca8f91241d0e162376ac99eebaca3f689fa860900740560"
   end
 
   def install
